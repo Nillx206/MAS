@@ -1,2 +1,5 @@
-# MAS
-Multi-agent systems assignment
+# required packages: 
+numpy
+matplotlib
+ipykernel
+
